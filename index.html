@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colivio</title>
+    <meta name="description" content="AI-powered roommate compatibility and co-living matchmaking platform. Find a roommate who truly fits your life with our advanced matching algorithm.">
+    <meta name="keywords" content="roommate finder, co-living, roommate matching, AI compatibility, shared living">
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="yelp.png">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="yelp.png" alt="Colivio Logo" class="brand-logo">
+                <span class="brand-name">Colivio</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#how-it-works" class="nav-link">How it works</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <button class="btn btn-outline">Sign In</button>
+                <button class="btn btn-primary">Get Started</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find a roommate who truly fits your life
+                </h1>
+                <p class="hero-subtitle">
+                    Our AI-powered matching algorithm analyzes lifestyle habits, personality traits, and communication styles to connect you with compatible roommates.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-large" id="getMatchedBtn">
+                        Get Matched
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <p class="cta-note">Free to start • Takes 5 minutes</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=500&fit=crop&crop=face" alt="Modern apartment interior" class="hero-main-image">
+                    <div class="floating-card card-1">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&crop=face" alt="Sarah M." class="card-avatar">
+                        <div class="card-info">
+                            <h4>Sarah M.</h4>
+                            <p>Compatibility: 94%</p>
+                        </div>
+                        <div class="compatibility-badge">94%</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Alex K." class="card-avatar">
+                        <div class="card-info">
+                            <h4>Alex K.</h4>
+                            <p>Compatibility: 87%</p>
+                        </div>
+                        <div class="compatibility-badge">87%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Search -->
+    <section class="quick-search" id="quickSearch">
+        <div class="container">
+            <h2 class="section-title">Find Your Perfect Match</h2>
+            <div class="search-form">
+                <div class="search-field">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="Enter city or neighborhood" aria-label="Search location">
+                </div>
+                <div class="search-field">
+                    <label for="budget">Budget</label>
+                    <select id="budget" aria-label="Select budget range">
+                        <option value="">Any budget</option>
+                        <option value="500-1000">$500 - $1,000</option>
+                        <option value="1000-1500">$1,000 - $1,500</option>
+                        <option value="1500-2000">$1,500 - $2,000</option>
+                        <option value="2000+">$2,000+</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label for="moveIn">Move-in Date</label>
+                    <input type="date" id="moveIn" aria-label="Select move-in date">
+                </div>
+                <button class="btn btn-primary search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Colivio Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Complete Your Profile</h3>
+                        <p>Answer questions about your lifestyle, habits, and preferences. Our AI learns what makes you tick.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Get Your Compatibility Score</h3>
+                        <p>We analyze your responses and create a detailed compatibility profile with potential matches.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Browse & Filter Matches</h3>
+                        <p>Explore profiles with high compatibility scores and use filters to find your ideal roommate.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Connect Safely</h3>
+                        <p>Message potential roommates through our secure platform with built-in safety features.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compatibility Score Explainer -->
+    <section class="compatibility-explainer">
+        <div class="container">
+            <div class="explainer-content">
+                <div class="explainer-text">
+                    <h2>Our AI Compatibility Algorithm</h2>
+                    <p>We analyze multiple factors to calculate your compatibility score:</p>
+                    <ul class="compatibility-factors">
+                        <li><strong>Lifestyle Habits:</strong> Sleep schedule, cleanliness, social preferences</li>
+                        <li><strong>Personality Traits:</strong> Communication style, conflict resolution, values</li>
+                        <li><strong>Living Preferences:</strong> Noise tolerance, guest policies, shared spaces</li>
+                        <li><strong>Non-negotiables:</strong> Smoking, pets, overnight guests, quiet hours</li>
+                    </ul>
+                    <div class="score-example">
+                        <div class="score-visual">
+                            <div class="score-circle">
+                                <span class="score-number">94</span>
+                                <span class="score-label">Compatibility</span>
+                            </div>
+                        </div>
+                        <p class="score-description">Scores above 80% indicate excellent compatibility for long-term co-living.</p>
+                    </div>
+                </div>
+                <div class="explainer-visual">
+                    <div class="algorithm-visualization">
+                        <div class="algo-step">
+                            <div class="algo-icon">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=40&h=40&fit=crop" alt="Analytics" class="algo-icon-img">
+                        </div>
+                            <span>Analyze</span>
+                        </div>
+                        <div class="algo-arrow">→</div>
+                        <div class="algo-step">
+                            <div class="algo-icon">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=40&h=40&fit=crop" alt="AI Processing" class="algo-icon-img">
+                        </div>
+                            <span>Process</span>
+                        </div>
+                        <div class="algo-arrow">→</div>
+                        <div class="algo-step">
+                            <div class="algo-icon">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=40&h=40&fit=crop" alt="Scoring" class="algo-icon-img">
+                        </div>
+                            <span>Score</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Section -->
+    <section class="browse-section">
+        <div class="container">
+            <div class="browse-header">
+                <h2>Browse Compatible Roommates</h2>
+                <div class="filter-toggle">
+                    <button class="btn btn-outline" id="filterToggle">
+                        <span class="filter-icon">Filter</span>
+                        Filters
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filters Panel -->
+            <div class="filters-panel" id="filtersPanel">
+                <div class="filters-content">
+                    <div class="filter-group">
+                        <label>Location & Radius</label>
+                        <div class="filter-row">
+                            <input type="text" placeholder="City or neighborhood" class="filter-input">
+                            <select class="filter-select">
+                                <option value="1">1 mile</option>
+                                <option value="5">5 miles</option>
+                                <option value="10">10 miles</option>
+                                <option value="25">25 miles</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Budget Range</label>
+                        <div class="budget-slider">
+                            <input type="range" min="500" max="3000" value="1500" class="slider" id="budgetSlider">
+                            <div class="slider-labels">
+                                <span>$500</span>
+                                <span id="budgetValue">$1,500</span>
+                                <span>$3,000+</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Compatibility Score</label>
+                        <div class="score-slider">
+                            <input type="range" min="60" max="100" value="80" class="slider" id="scoreSlider">
+                            <div class="slider-labels">
+                                <span>60%</span>
+                                <span id="scoreValue">80%</span>
+                                <span>100%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Preferences</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Verified profiles only
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Pet-friendly
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Non-smoking
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Quiet hours respected
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button class="btn btn-outline">Clear All</button>
+                        <button class="btn btn-primary">Apply Filters</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Cards -->
+            <div class="profile-cards">
+                <div class="profile-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=300&h=200&fit=crop" alt="Sarah Mitchell's room" class="profile-image">
+                        <div class="verification-badge">Verified</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Sarah Mitchell</h3>
+                            <div class="compatibility-score">94%</div>
+                        </div>
+                        <div class="card-location">
+                            <span class="location-icon">Location</span>
+                            <span>Mission District, San Francisco</span>
+                        </div>
+                        <div class="card-budget">$1,200/month</div>
+                        <div class="lifestyle-tags">
+                            <span class="tag">Early Bird</span>
+                            <span class="tag">Clean Freak</span>
+                            <span class="tag">Social</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn btn-outline btn-small">View Profile</button>
+                            <button class="btn btn-primary btn-small">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop" alt="Alex Chen's room" class="profile-image">
+                        <div class="verification-badge">Verified</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Alex Chen</h3>
+                            <div class="compatibility-score">87%</div>
+                        </div>
+                        <div class="card-location">
+                            <span class="location-icon">Location</span>
+                            <span>SoMa, San Francisco</span>
+                        </div>
+                        <div class="card-budget">$1,400/month</div>
+                        <div class="lifestyle-tags">
+                            <span class="tag">Night Owl</span>
+                            <span class="tag">Minimalist</span>
+                            <span class="tag">Quiet</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn btn-outline btn-small">View Profile</button>
+                            <button class="btn btn-primary btn-small">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300&h=200&fit=crop" alt="Jordan Williams' room" class="profile-image">
+                        <div class="verification-badge">Verified</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Jordan Williams</h3>
+                            <div class="compatibility-score">91%</div>
+                        </div>
+                        <div class="card-location">
+                            <span class="location-icon">Location</span>
+                            <span>Castro, San Francisco</span>
+                        </div>
+                        <div class="card-budget">$1,100/month</div>
+                        <div class="lifestyle-tags">
+                            <span class="tag">Flexible</span>
+                            <span class="tag">Pet Lover</span>
+                            <span class="tag">Active</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn btn-outline btn-small">View Profile</button>
+                            <button class="btn btn-primary btn-small">Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Successful Matches</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">94%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">2.3</div>
+                    <div class="stat-label">Avg. Months to Match</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">Cities</div>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <h2>What Our Users Say</h2>
+                <div class="testimonial-cards">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Colivio matched me with my perfect roommate! We've been living together for 8 months and it's been amazing. The compatibility score was spot on."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Emma Rodriguez" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The AI really understands what makes people compatible. I found someone who shares my values and lifestyle within 2 weeks of signing up."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&crop=face" alt="Marcus Johnson" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Marcus Johnson</h4>
+                                <p>Austin, TX</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Finally, a platform that goes beyond just photos and basic info. The detailed compatibility analysis helped me make the right choice."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&h=60&fit=crop&crop=face" alt="Priya Patel" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Priya Patel</h4>
+                                <p>Seattle, WA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">$0<span>/month</span></div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li>Basic profile creation</li>
+                            <li>Browse up to 10 profiles</li>
+                            <li>Send 5 messages per week</li>
+                            <li>Basic compatibility scores</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-outline">Get Started Free</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Plus</h3>
+                        <div class="price">$19<span>/month</span></div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li>Everything in Free</li>
+                            <li>Unlimited profile browsing</li>
+                            <li>Unlimited messaging</li>
+                            <li>Advanced compatibility insights</li>
+                            <li>Priority customer support</li>
+                            <li>Verified profile badge</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary">Start Plus Trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How does the compatibility algorithm work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our AI analyzes your responses to lifestyle questions, personality assessments, and living preferences to calculate compatibility scores. The algorithm considers factors like sleep schedules, cleanliness habits, social preferences, communication styles, and non-negotiable requirements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Is my personal information secure?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we take privacy seriously. All personal information is encrypted and stored securely. We never share your data with third parties without your explicit consent. Our messaging system is also secure and monitored for safety.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How long does it take to find a match?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most users find compatible matches within 2-4 weeks. The exact timeline depends on your location, preferences, and how active you are on the platform. Plus members typically find matches faster due to priority features.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can I change my preferences after signing up?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! You can update your profile, preferences, and search criteria at any time. Changes will automatically update your compatibility scores and search results.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What if I don't like my matches?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can always adjust your filters and preferences to see different matches. Our algorithm learns from your interactions and feedback to improve future recommendations. You can also contact our support team for personalized assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <img src="yelp.png" alt="Colivio Logo" class="brand-logo">
+                        <span class="brand-name">Colivio</span>
+                    </div>
+                    <p>AI-powered roommate compatibility and co-living matchmaking platform.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#how-it-works">How it works</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">Success Stories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Safety Tips</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">Accessibility</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Colivio. All rights reserved.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="LinkedIn">LI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
